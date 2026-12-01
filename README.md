@@ -398,6 +398,6 @@ Split is the one standard move not implemented yet. Every other part of the game
 
 ## Author
 
-**Kevin**: IT technician moving toward full-stack development. Code Institute full-stack graduate.
+**Kevin Ölmheden**: developer based in Stockholm with a background in IT operations, moving toward DevOps and development.
 GitHub: [@kevinolm10](https://github.com/kevinolm10)
 Original school project: [BlackJack Showdown](https://github.com/Kevinolm10/BlackJack-Showdown)
